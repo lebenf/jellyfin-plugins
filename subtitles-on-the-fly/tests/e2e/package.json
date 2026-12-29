@@ -1,0 +1,6 @@
+{
+  "name": "subtitles-on-the-fly-e2e",
+  "private": true,
+  "scripts": { "test": "node --test --test-concurrency=2 ." },
+  "devDependencies": { "playwright-core": "1.50.1" }
+}
