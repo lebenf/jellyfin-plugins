@@ -13,6 +13,7 @@
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="../../shared/*.cs" LinkBase="Shared" />
     <!-- WithCulture=false: otherwise MSBuild moves it.json & co. into satellite assemblies. -->
     <EmbeddedResource Include="Web/**/*" WithCulture="false" LogicalName="Web/%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>

@@ -1,0 +1,6 @@
+{
+  "name": "version-grouper-e2e",
+  "private": true,
+  "scripts": { "test": "node --test ." },
+  "devDependencies": { "playwright-core": "1.50.1" }
+}

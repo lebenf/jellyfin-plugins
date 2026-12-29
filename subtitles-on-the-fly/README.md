@@ -14,25 +14,9 @@ Works in the web client, and only for users allowed to manage subtitles. Native 
 own player and are not affected. The plugin relies on the web player's markup, so a Jellyfin update
 can make the button disappear until the plugin is updated.
 
-## Translations
+## Tests
 
-Strings live in `src/Web/i18n/<language>.json`. To add a language, copy `en.json`, translate the
-values and rebuild. Regional files (`pt-BR.json`) are supported, missing keys fall back to English,
-and plurals use the `.one`/`.few`/`.many`/`.other` suffixes. The tests check keys and placeholders.
-
-## Development
-
-Needs podman, ffmpeg, Node 18+ and Google Chrome (browser tests only).
-
-    dev/dev.sh up        # http://127.0.0.1:8097, user dev, password dev
-    dev/dev.sh reload    # rebuild and restart after a change
     node --test tests/core.test.js
-    cd tests/e2e && npm install && npm test
-    dev/dev.sh down      # or "clean" to delete the data too
+    cd tests/e2e && npm install && npm test    # needs the dev pod
 
-The pod includes a fake subtitle provider (`dev/FakeSubtitles`), so no account or quota is needed.
-
-## Install
-
-Copy `dist/plugin/Jellyfin.Plugin.SubtitlesOnTheFly.dll` to
-`<config>/plugins/SubtitlesOnTheFly/` and restart Jellyfin.
+See the [main README](../README.md) for development, installation and translations.

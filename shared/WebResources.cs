@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.RegularExpressions;
 
-namespace Jellyfin.Plugin.SubtitlesOnTheFly;
+namespace Jellyfin.Plugin.Shared;
 
 /// <summary>Reads the client files embedded in the assembly.</summary>
 internal static partial class WebResources
