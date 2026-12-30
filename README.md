@@ -30,3 +30,10 @@ Each plugin keeps its strings in `src/Web/i18n/<language>.json`. To add a langua
 translate the values and rebuild. Regional files (`pt-BR.json`) are supported, missing keys fall back
 to English, and plurals use the `.one`/`.few`/`.many`/`.other` suffixes. The tests check keys and
 placeholders.
+
+## License
+
+Copyright (C) 2026 Lorenzo Benfenati
+
+The plugins in this repository are free software, released under the
+[GNU General Public License, version 3](LICENSE). They come with no warranty.
